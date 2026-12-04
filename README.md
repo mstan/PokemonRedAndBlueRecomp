@@ -10,6 +10,8 @@ The shared **GB/GBC recomp-ui** provides the cover-art launcher, input and audio
 
 ## Screenshots
 
+These screenshots and earlier delivered-preview notes refer to historical builds.
+
 ### Viewport sizes
 
 #### Red
@@ -32,22 +34,20 @@ Use the current game archive from the project’s release channel when available
 
 ## Build from source
 
-Requires CMake 3.24+, Ninja, Python 3.11+, GCC or Clang with GNU C extensions, SDL2 and OpenGL. Windows uses a MinGW-w64 GCC/Clang environment; MSVC C is unsupported.
-
-1. Obtain the gbcllr source, check out `engine_revision` from [`games.json`](games.json), and initialize its pinned submodules with `git submodule update --init --recursive`.
-2. Supply your own original cartridge matching a SHA256 below. A matching boot ROM can be selected in the launcher or supplied as `GBCLLR_BOOT_ROM`.
-3. Configure a separate build directory per variant, build, then open the generated `Play.cmd` (Windows) or `Play.sh` (Linux) beside `gbcllr-run`. These entry points use the shared graphical launcher.
+Requires the engine's documented CMake, Ninja, Python, compiler and SDL dependencies. Initialize the pinned engine with `git submodule update --init --recursive`, then use its shared title builder and packager:
 
 ```sh
-cmake -S . -B build-red -G Ninja -DCMAKE_BUILD_TYPE=Release \
-  -DGBCLLR_ROOT="/path/to/gbcllr" \
-  -DGAME=red -DGBCLLR_ROM="/path/to/owned/game.rom"
-cmake --build build-red --parallel 1
+python gbcllr/tools/package_game.py --manifest games.json \
+  --rom "red=/path/to/owned/red.gb" \
+  --rom "blue=/path/to/owned/blue.gb" \
+  --build-dir build --review --jobs 3 --output preview
 ```
 
-Use `-DGAME=blue` and a separate `build-blue` directory for Blue. To include the optional native Extended package, set `GBCLLR_GEN1_EXTENDED_DATA` to data generated with the engine’s `tools/gen1_extended_data.py`; its documented donor inputs are read-only and are not included here.
+This produces one quick HLE app supporting both original cartridges. Select the cartridge you own in its launcher and choose Play; the app remembers it and uses the matching cover. No boot ROM is required. Startup, Mods, controls, generation and packaging come from the engine; this repository contains the title data and artwork.
 
-Experimental linked play is included in source-build defaults. Compiling additional compatible cartridges requires `GBCLLR_ADDITIONAL_ROMS`; see the engine README for the exact content and peer-compatibility requirements.
+Fresh profiles use Widescreen with Fit to screen. Existing aspect, mod and control choices and native saves stay in their per-cartridge profiles. Linked play uses the existing shared engine path; general connected-play qualification remains separate.
+
+Optional native Extended content remains an engine development path using `tools/gen1_extended_data.py` and `GBCLLR_GEN1_EXTENDED_DATA`. The player packager excludes frozen cartridge-derived headers; automatic content preparation is still pending. See the engine README for that developer setup.
 
 | Variant | Model | Original cartridge SHA256 |
 | --- | --- | --- |
