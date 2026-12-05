@@ -37,7 +37,9 @@ release's `Pokemon_Red_Blue.sav` (then the cartridge header title plus `.sav`)
 beside the selected cartridge, beside this app, in this app's immediate sibling
 folders, then in the cartridge folder's immediate sibling folders.
 Red and Blue each adopt that one old file on their own first Play. The original
-is kept and existing progress is never replaced. Controls from the earlier
+is kept and existing progress is never replaced. An old save is copied in once;
+clearing the save afterwards starts fresh, and the launcher's save Import can
+bring a file in again. Controls from the earlier
 release start fresh; set your preferred bindings in Settings. Existing gbcllr
 controls and progress are kept.
 
