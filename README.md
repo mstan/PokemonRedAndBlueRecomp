@@ -32,6 +32,17 @@ Earlier preview builds and their validation notes are historical. The current so
 
 No gbcllr release has been published yet; the existing releases (up to v0.1.1) are the earlier gb-recompiled builds. Retain your profile when updating. ROMs, boot ROMs, generated cartridge data, user saves and compiled binaries are not committed here.
 
+On first Play with no current save, the app automatically looks for the earlier
+release's `Pokemon_Red_Blue.sav` (then the cartridge header title plus `.sav`)
+beside the selected cartridge, beside this app, in this app's immediate sibling
+folders, then in the cartridge folder's immediate sibling folders.
+Red and Blue each adopt that one old file on their own first Play. The original
+is kept and existing progress is never replaced. An old save is copied in once;
+clearing the save afterwards starts fresh, and the launcher's save Import can
+bring a file in again. Controls from the earlier
+release start fresh; set your preferred bindings in Settings. Existing gbcllr
+controls and progress are kept.
+
 ## Build from source
 
 Requires the engine's documented CMake, Ninja, Python, compiler and SDL dependencies. Initialize the pinned engine with `git submodule update --init --recursive`, then use its shared title builder and packager:

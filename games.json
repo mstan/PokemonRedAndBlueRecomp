@@ -1,21 +1,23 @@
 {
   "format": 2,
   "id": "pokemon-red-blue",
-  "name": "Pokémon Red and Blue",
-  "engine_revision": "56777cd35eb99b04a07dbfc402f39172767c94fa",
+  "name": "Pok\u00e9mon Red and Blue",
+  "engine_revision": "103035510b2e72fffb7d57d96380dcb20d13e9a4",
   "default": "red",
   "games": {
     "red": {
-      "title": "Pokémon Red",
+      "title": "Pok\u00e9mon Red",
       "model": "dmg",
       "sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
-      "boxart": "assets/boxart/red.tga"
+      "boxart": "assets/boxart/red.tga",
+      "legacy_save": "Pokemon_Red_Blue"
     },
     "blue": {
-      "title": "Pokémon Blue",
+      "title": "Pok\u00e9mon Blue",
       "model": "dmg",
       "sha256": "2a951313c2640e8c2cb21f25d1db019ae6245d9c7121f754fa61afd7bee6452d",
-      "boxart": "assets/boxart/blue.tga"
+      "boxart": "assets/boxart/blue.tga",
+      "legacy_save": "Pokemon_Red_Blue"
     }
   }
 }
