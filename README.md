@@ -2,15 +2,15 @@
 
 <img src="assets/boxart/red.png" alt="Pokémon Red boxart" width="200"> <img src="assets/boxart/blue.png" alt="Pokémon Blue boxart" width="200">
 
-Initial **Windows and Linux preview builds powered by gbcllr**. This is the existing game repository with its history retained. It previously used a gb-recompiled fork; the earlier implementation is preserved on [`legacy`](https://github.com/mstan/PokemonRedAndBlueRecomp/tree/legacy). The default branch now builds against the pinned gbcllr engine.
+Pokémon Red and Blue on the shared **gbcllr** engine. This is the existing game repository with its history retained. It previously used a gb-recompiled fork (releases up to v0.1.1); the default branch now builds against the pinned gbcllr engine.
 
-Adaptive overworld presentation, complete native actor poses and persistent wide color transitions. With separately generated native Extended data, the Mods page also offers the added species and optional expanded encounters. Battles and menus retain their original presentation.
+Adaptive overworld presentation, complete native actor poses and persistent wide color transitions. Battles and menus retain their original presentation. Optional Extended content is not included in player builds yet.
 
 The shared **GB/GBC recomp-ui** provides the cover-art launcher, input and audio settings, and in-game Mods (`Esc`). Adaptive **Fit to screen** is enabled for a fresh profile. Existing player choices are preserved. Enhancements use native hooks and host services; they do not modify the supplied ROM.
 
 ## Screenshots
 
-These screenshots and earlier delivered-preview notes refer to historical builds.
+These screenshots are from earlier preview builds.
 
 ### Viewport sizes
 
@@ -28,9 +28,9 @@ These screenshots and earlier delivered-preview notes refer to historical builds
 
 ## Builds and current scope
 
-Initial preview validation is complete for the delivered Windows/Linux builds. Full game-content, connected-play and sustained performance qualification remain ongoing; this is an experimental initial release. See the pinned engine’s `STATUS.md` for the accepted scope and known limitations.
+Earlier preview builds and their validation notes are historical. The current source has been built and checked on Windows only; full game-content, connected-play and sustained performance qualification remain ongoing.
 
-Use the current game archive from the project’s release channel when available. Launch its Windows or Linux entry point, and retain your profile when updating. ROMs, boot ROMs, generated cartridge data, user saves and compiled binaries are not committed here.
+No gbcllr release has been published yet; the existing releases (up to v0.1.1) are the earlier gb-recompiled builds. Retain your profile when updating. ROMs, boot ROMs, generated cartridge data, user saves and compiled binaries are not committed here.
 
 ## Build from source
 
@@ -47,7 +47,7 @@ This produces one quick HLE app supporting both original cartridges. Select the 
 
 Fresh profiles use Widescreen with Fit to screen. Existing aspect, mod and control choices and native saves stay in their per-cartridge profiles. Linked play uses the existing shared engine path; general connected-play qualification remains separate.
 
-Optional native Extended content remains an engine development path using `tools/gen1_extended_data.py` and `GBCLLR_GEN1_EXTENDED_DATA`. The player packager excludes frozen cartridge-derived headers; automatic content preparation is still pending. See the engine README for that developer setup.
+Optional native Extended content is not included in player builds yet.
 
 | Variant | Model | Original cartridge SHA256 |
 | --- | --- | --- |
