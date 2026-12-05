@@ -32,11 +32,14 @@ Earlier preview builds and their validation notes are historical. The current so
 
 No gbcllr release has been published yet; the existing releases (up to v0.1.1) are the earlier gb-recompiled builds. Retain your profile when updating. ROMs, boot ROMs, generated cartridge data, user saves and compiled binaries are not committed here.
 
-On first Play, a correctly sized in-game save from the earlier release is
-copied automatically from beside the selected cartridge or the app when no
-current save exists. The original file is kept and existing progress is never
-replaced. Controls from the earlier release start fresh; set your preferred
-bindings in Settings. Existing gbcllr controls and progress are kept.
+On first Play with no current save, the app automatically looks for the earlier
+release's `Pokemon_Red_Blue.sav` (then the cartridge header title plus `.sav`)
+beside the selected cartridge, beside this app, in this app's immediate sibling
+folders, then in the cartridge folder's immediate sibling folders.
+Red and Blue each adopt that one old file on their own first Play. The original
+is kept and existing progress is never replaced. Controls from the earlier
+release start fresh; set your preferred bindings in Settings. Existing gbcllr
+controls and progress are kept.
 
 ## Build from source
 
