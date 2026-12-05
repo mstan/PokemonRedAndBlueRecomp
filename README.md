@@ -32,6 +32,12 @@ Earlier preview builds and their validation notes are historical. The current so
 
 No gbcllr release has been published yet; the existing releases (up to v0.1.1) are the earlier gb-recompiled builds. Retain your profile when updating. ROMs, boot ROMs, generated cartridge data, user saves and compiled binaries are not committed here.
 
+On first Play, a correctly sized in-game save from the earlier release is
+copied automatically from beside the selected cartridge or the app when no
+current save exists. The original file is kept and existing progress is never
+replaced. Controls from the earlier release start fresh; set your preferred
+bindings in Settings. Existing gbcllr controls and progress are kept.
+
 ## Build from source
 
 Requires the engine's documented CMake, Ninja, Python, compiler and SDL dependencies. Initialize the pinned engine with `git submodule update --init --recursive`, then use its shared title builder and packager:
