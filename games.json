@@ -2,7 +2,7 @@
   "format": 2,
   "id": "pokemon-red-blue",
   "name": "Pok\u00e9mon Red and Blue",
-  "engine_revision": "ec1d74553c5923706f2efc6f60dba442fed7db87",
+  "engine_revision": "103035510b2e72fffb7d57d96380dcb20d13e9a4",
   "default": "red",
   "games": {
     "red": {
