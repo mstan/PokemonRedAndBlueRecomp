@@ -2,7 +2,7 @@
   "format": 2,
   "id": "pokemon-red-blue",
   "name": "Pok\u00e9mon Red and Blue",
-  "engine_revision": "103035510b2e72fffb7d57d96380dcb20d13e9a4",
+  "engine_revision": "1fec38289667fa376edfd10c791f283f3008f64d",
   "default": "red",
   "games": {
     "red": {
@@ -10,14 +10,25 @@
       "model": "dmg",
       "sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
       "boxart": "assets/boxart/red.tga",
-      "legacy_save": "Pokemon_Red_Blue"
+      "legacy_save": "Pokemon_Red_Blue",
+      "mod": "builtin:red-adaptive",
+      "mod_author": "gbcllr contributors",
+      "copied_code": [
+        {
+          "source": 19451,
+          "end": 19461,
+          "destination": 65408
+        }
+      ]
     },
     "blue": {
       "title": "Pok\u00e9mon Blue",
       "model": "dmg",
       "sha256": "2a951313c2640e8c2cb21f25d1db019ae6245d9c7121f754fa61afd7bee6452d",
       "boxart": "assets/boxart/blue.tga",
-      "legacy_save": "Pokemon_Red_Blue"
+      "legacy_save": "Pokemon_Red_Blue",
+      "mod": "builtin:blue-adaptive",
+      "mod_author": "gbcllr contributors"
     }
   }
 }
