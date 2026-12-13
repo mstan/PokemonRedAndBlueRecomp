@@ -66,3 +66,15 @@ Optional native Extended content is not included in player builds yet.
 | `blue` | DMG | `2a951313c2640e8c2cb21f25d1db019ae6245d9c7121f754fa61afd7bee6452d` |
 
 Native in-game saves and settings use the engine’s per-cartridge user profile. Back them up before changing installations. Save states are specific to a build. Artwork attribution is in [assets/boxart/README.md](assets/boxart/README.md).
+
+## License
+
+For this project's code covered by the [PolyForm Noncommercial License](LICENSE),
+[PERMISSIONS.md](PERMISSIONS.md) grants standing permission for voluntary
+donations, sponsorships, and advertising revenue, including support for broader
+development initiatives. Payment must not buy access to the software, games
+built with it, or their updates, features, or game content, including early access.
+
+Matthew Stanley has authority from the relevant copyright holders to grant
+these permissions for the project's PolyForm-covered code. Third-party
+components and code explicitly licensed under other terms retain those terms.
